@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.sriramrocks1994.safar",
+      "sha256_cert_fingerprints": [
+        "6F:22:1C:9B:B3:F9:DA:8F:61:A6:AF:67:65:4C:92:2D:C1:32:BD:31:23:69:43:52:13:D3:33:2F:6E:82:97:60"
+      ]
+    }
+  }
+]
