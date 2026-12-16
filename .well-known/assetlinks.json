@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "io.github.sriramrocks1994.safar",
       "sha256_cert_fingerprints": [
-        "E0:1F:FF:1A:1D:8B:F8:79:EC:19:0D:80:62:6B:F1:94:F9:62:4F:BB:40:D9:20:B9:5C:A9:FA:EA:8F:AB:7E:15"
+        "E0:1F:FF:1A:1D:8B:F8:79:EC:19:0D:80:62:6B:F1:94:F9:62:4F:BB:40:D9:20:B9:5C:A9:FA:EA:8F:AB:7E:15",
+        "18:41:AC:6D:5C:78:D3:E9:02:41:37:A0:4F:54:1E:93:82:A4:1A:BD:1F:1B:2E:F6:B2:99:3F:CE:3A:66:8F:D9"
       ]
     }
   }
